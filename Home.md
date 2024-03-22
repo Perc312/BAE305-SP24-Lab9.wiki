@@ -1,4 +1,4 @@
-# Lab 9 Report - App Development
+# Lab 9 Report - Take Control: The PID Feedback Controller
 
 Group members:
 * Anastasia Myers
